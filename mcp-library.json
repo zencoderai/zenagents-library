@@ -675,6 +675,25 @@
       }
     ]
   },
+  "giky api catalog review": {
+    "name": "Giky API Catalog Review",
+    "description": "Review image and video pricing changes between two saved Giky API catalog snapshots. This local read-only MCP server shows conditional rates and separate input-image fees without an API key or a generation call.",
+    "link": "https://github.com/shisan12323/giky-api-desktop-catalog-review/releases/tag/v0.1.0",
+    "icon": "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",
+    "author": "shisan12323",
+    "configs": [
+      {
+        "command": "node",
+        "args": [
+          "<ABSOLUTE_PATH_TO_EXTRACTED_MCPB>/server/index.mjs"
+        ],
+        "env": {
+          "GIKY_REVIEW_CURRENT": "<ABSOLUTE_PATH_TO_CURRENT_SNAPSHOT_JSON>",
+          "GIKY_REVIEW_PREVIOUS": "<ABSOLUTE_PATH_TO_PREVIOUS_SNAPSHOT_JSON>"
+        }
+      }
+    ]
+  },
   "git": {
     "name": "Git",
     "description": "Tools to read, search, and manipulate Git repositories",
