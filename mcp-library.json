@@ -8,7 +8,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "agentql-mcp"],
+        "args": [
+          "-y",
+          "agentql-mcp"
+        ],
         "env": {
           "AGENTQL_API_KEY": "YOUR_API_KEY"
         }
@@ -24,7 +27,11 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "agentrpc", "mcp"],
+        "args": [
+          "-y",
+          "agentrpc",
+          "mcp"
+        ],
         "env": {
           "AGENTRPC_API_SECRET": "<YOUR_API_SECRET>"
         }
@@ -33,7 +40,7 @@
   },
   "aiven": {
     "name": "Aiven",
-    "description": "Navigate your Aiven projects and interact with the PostgreSQL®, Apache Kafka®, ClickHouse® and OpenSearch® services",
+    "description": "Navigate your Aiven projects and interact with the PostgreSQL\u00ae, Apache Kafka\u00ae, ClickHouse\u00ae and OpenSearch\u00ae services",
     "link": "https://github.com/Aiven-Open/mcp-aiven",
     "icon": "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",
     "author": "Aiven-Open",
@@ -66,7 +73,12 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["--directory", "YOUR_REPO_PATH/src/iotdb_mcp_server", "run", "server.py"],
+        "args": [
+          "--directory",
+          "YOUR_REPO_PATH/src/iotdb_mcp_server",
+          "run",
+          "server.py"
+        ],
         "env": {
           "IOTDB_HOST": "127.0.0.1",
           "IOTDB_PORT": "6667",
@@ -101,14 +113,16 @@
   },
   "apimatic mcp": {
     "name": "APIMatic MCP",
-    "description": "APIMatic MCP Server is used to validate OpenAPI specifications using APIMatic. The server processes OpenAPI files and returns validation summaries by leveraging APIMatic’s API.",
+    "description": "APIMatic MCP Server is used to validate OpenAPI specifications using APIMatic. The server processes OpenAPI files and returns validation summaries by leveraging APIMatic\u2019s API.",
     "link": "https://github.com/apimatic/apimatic-validator-mcp",
     "icon": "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",
     "author": "apimatic",
     "configs": [
       {
         "command": "node",
-        "args": ["C:\\PATH\\TO\\PARENT\\FOLDER\\build\\index.js"],
+        "args": [
+          "C:\\PATH\\TO\\PARENT\\FOLDER\\build\\index.js"
+        ],
         "env": {
           "APIMATIC_API_KEY": "<Add your APIMatic token here>"
         }
@@ -124,7 +138,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@datastax/astra-db-mcp"],
+        "args": [
+          "-y",
+          "@datastax/astra-db-mcp"
+        ],
         "env": {
           "ASTRA_DB_APPLICATION_TOKEN": "your_astra_db_token",
           "ASTRA_DB_API_ENDPOINT": "your_astra_db_endpoint"
@@ -161,7 +178,10 @@
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-aws-kb-retrieval"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-aws-kb-retrieval"
+        ],
         "env": {
           "AWS_ACCESS_KEY_ID": "YOUR_ACCESS_KEY_HERE",
           "AWS_SECRET_ACCESS_KEY": "YOUR_SECRET_ACCESS_KEY_HERE",
@@ -179,7 +199,10 @@
     "configs": [
       {
         "command": "/path/to/your/axiom-mcp-binary",
-        "args": ["--config", "/path/to/your/config.txt"],
+        "args": [
+          "--config",
+          "/path/to/your/config.txt"
+        ],
         "env": {
           "AXIOM_TOKEN": "xaat-your-token",
           "AXIOM_URL": "https://api.axiom.co",
@@ -197,7 +220,9 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["@bankless/onchain-mcp"],
+        "args": [
+          "@bankless/onchain-mcp"
+        ],
         "env": {
           "BANKLESS_API_TOKEN": "your_api_token_here"
         }
@@ -213,7 +238,11 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["--from", "git+https://github.com/ahnlabio/bicscan-mcp", "bicscan-mcp"],
+        "args": [
+          "--from",
+          "git+https://github.com/ahnlabio/bicscan-mcp",
+          "bicscan-mcp"
+        ],
         "env": {
           "BICSCAN_API_KEY": "YOUR_BICSCAN_API_KEY_HERE"
         }
@@ -258,14 +287,24 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "BRAVE_API_KEY", "mcp/brave-search"],
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "BRAVE_API_KEY",
+          "mcp/brave-search"
+        ],
         "env": {
           "BRAVE_API_KEY": "YOUR_API_KEY_HERE"
         }
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-brave-search"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-brave-search"
+        ],
         "env": {
           "BRAVE_API_KEY": "YOUR_API_KEY_HERE"
         }
@@ -281,7 +320,9 @@
     "configs": [
       {
         "command": "node",
-        "args": ["path/to/mcp-server-browserbase/browserbase/dist/index.js"],
+        "args": [
+          "path/to/mcp-server-browserbase/browserbase/dist/index.js"
+        ],
         "env": {
           "BROWSERBASE_API_KEY": "<YOUR_BROWSERBASE_API_KEY>",
           "BROWSERBASE_PROJECT_ID": "<YOUR_BROWSERBASE_PROJECT_ID>"
@@ -333,7 +374,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@circleci/mcp-server-circleci"],
+        "args": [
+          "-y",
+          "@circleci/mcp-server-circleci"
+        ],
         "env": {
           "CIRCLECI_TOKEN": "your-circleci-token",
           "CIRCLECI_BASE_URL": "https://circleci.com"
@@ -350,7 +394,14 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["run", "--with", "mcp-clickhouse", "--python", "3.13", "mcp-clickhouse"],
+        "args": [
+          "run",
+          "--with",
+          "mcp-clickhouse",
+          "--python",
+          "3.13",
+          "mcp-clickhouse"
+        ],
         "env": {
           "CLICKHOUSE_HOST": "<clickhouse-host>",
           "CLICKHOUSE_PORT": "<clickhouse-port>",
@@ -373,7 +424,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["mcp-remote", "https://observability.mcp.cloudflare.com/sse"]
+        "args": [
+          "mcp-remote",
+          "https://observability.mcp.cloudflare.com/sse"
+        ]
       }
     ]
   },
@@ -386,7 +440,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@codacy/codacy-mcp"],
+        "args": [
+          "-y",
+          "@codacy/codacy-mcp"
+        ],
         "env": {
           "CODACY_ACCOUNT_TOKEN": "<YOUR_TOKEN>"
         }
@@ -402,7 +459,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["codelogic-mcp-server@latest"],
+        "args": [
+          "codelogic-mcp-server@latest"
+        ],
         "env": {
           "CODELOGIC_SERVER_HOST": "<url to the server e.g. https://myco.app.codelogic.com>",
           "CODELOGIC_USERNAME": "<my username>",
@@ -449,7 +508,12 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "convex@latest", "mcp", "start"]
+        "args": [
+          "-y",
+          "convex@latest",
+          "mcp",
+          "start"
+        ]
       }
     ]
   },
@@ -462,14 +526,19 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@e2b/mcp-server"],
+        "args": [
+          "-y",
+          "@e2b/mcp-server"
+        ],
         "env": {
           "E2B_API_KEY": "e2bApiKey"
         }
       },
       {
         "command": "uvx",
-        "args": ["e2b-mcp-server"],
+        "args": [
+          "e2b-mcp-server"
+        ],
         "env": {
           "E2B_API_KEY": "e2bApiKey"
         }
@@ -485,7 +554,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@elastic/mcp-server-elasticsearch"],
+        "args": [
+          "-y",
+          "@elastic/mcp-server-elasticsearch"
+        ],
         "env": {
           "ES_URL": "your-elasticsearch-url",
           "ES_API_KEY": "your-api-key"
@@ -502,14 +574,24 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "EVERART_API_KEY", "mcp/everart"],
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "EVERART_API_KEY",
+          "mcp/everart"
+        ],
         "env": {
           "EVERART_API_KEY": "your_key_here"
         }
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-everart"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-everart"
+        ],
         "env": {
           "EVERART_API_KEY": "your_key_here"
         }
@@ -525,7 +607,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-everything"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-everything"
+        ]
       }
     ]
   },
@@ -538,7 +623,9 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["/path/to/exa-mcp-server/build/index.js"],
+        "args": [
+          "/path/to/exa-mcp-server/build/index.js"
+        ],
         "env": {
           "EXA_API_KEY": "your-api-key-here"
         }
@@ -554,15 +641,25 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-server-fetch"]
+        "args": [
+          "mcp-server-fetch"
+        ]
       },
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "mcp/fetch"]
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "mcp/fetch"
+        ]
       },
       {
         "command": "python",
-        "args": ["-m", "mcp_server_fetch"]
+        "args": [
+          "-m",
+          "mcp_server_fetch"
+        ]
       }
     ]
   },
@@ -630,7 +727,12 @@
     "configs": [
       {
         "command": "/path/to/uv",
-        "args": ["--directory", "/absolute/path/to/financial-datasets-mcp", "run", "server.py"]
+        "args": [
+          "--directory",
+          "/absolute/path/to/financial-datasets-mcp",
+          "run",
+          "server.py"
+        ]
       }
     ]
   },
@@ -643,7 +745,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "firecrawl-mcp"],
+        "args": [
+          "-y",
+          "firecrawl-mcp"
+        ],
         "env": {
           "FIRECRAWL_API_KEY": "YOUR_API_KEY"
         }
@@ -671,7 +776,13 @@
     "configs": [
       {
         "command": "npm",
-        "args": ["--prefix", "<path/to/this/directory>", "run", "start", "run"]
+        "args": [
+          "--prefix",
+          "<path/to/this/directory>",
+          "run",
+          "start",
+          "run"
+        ]
       }
     ]
   },
@@ -684,7 +795,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-server-git"]
+        "args": [
+          "mcp-server-git"
+        ]
       },
       {
         "command": "docker",
@@ -715,7 +828,7 @@
       }
     ]
   },
-    "github": {
+  "github": {
     "name": "GitHub",
     "description": "GitHub's official MCP Server providing seamless integration with GitHub APIs, enabling advanced automation and interaction capabilities",
     "link": "https://github.com/github/github-mcp-server",
@@ -764,7 +877,10 @@
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-gitlab"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-gitlab"
+        ],
         "env": {
           "GITLAB_PERSONAL_ACCESS_TOKEN": "<YOUR_TOKEN>",
           "GITLAB_API_URL": "https://gitlab.com/api/v4"
@@ -794,7 +910,10 @@
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-gdrive"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-gdrive"
+        ]
       }
     ]
   },
@@ -807,14 +926,24 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "GOOGLE_MAPS_API_KEY", "mcp/google-maps"],
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "GOOGLE_MAPS_API_KEY",
+          "mcp/google-maps"
+        ],
         "env": {
           "GOOGLE_MAPS_API_KEY": "<YOUR_API_KEY>"
         }
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-google-maps"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-google-maps"
+        ],
         "env": {
           "GOOGLE_MAPS_API_KEY": "<YOUR_API_KEY>"
         }
@@ -830,7 +959,9 @@
     "configs": [
       {
         "command": "mcp-grafana",
-        "args": ["-debug"],
+        "args": [
+          "-debug"
+        ],
         "env": {
           "GRAFANA_URL": "http://localhost:3000",
           "GRAFANA_API_KEY": "<your service account token>"
@@ -847,7 +978,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "graphlit-mcp-server"],
+        "args": [
+          "-y",
+          "graphlit-mcp-server"
+        ],
         "env": {
           "GRAPHLIT_ORGANIZATION_ID": "your-organization-id",
           "GRAPHLIT_ENVIRONMENT_ID": "your-environment-id",
@@ -891,7 +1025,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@heroku/mcp-server"],
+        "args": [
+          "-y",
+          "@heroku/mcp-server"
+        ],
         "env": {
           "HEROKU_API_KEY": "<YOUR_HEROKU_AUTH_TOKEN>"
         }
@@ -907,7 +1044,12 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["run", "--with", "hologres-mcp-server", "hologres-mcp-server"],
+        "args": [
+          "run",
+          "--with",
+          "hologres-mcp-server",
+          "hologres-mcp-server"
+        ],
         "env": {
           "HOLOGRES_HOST": "host",
           "HOLOGRES_PORT": "port",
@@ -927,7 +1069,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "hyperbrowser-mcp"],
+        "args": [
+          "-y",
+          "hyperbrowser-mcp"
+        ],
         "env": {
           "HYPERBROWSER_API_KEY": "YOUR-API-KEY"
         }
@@ -943,7 +1088,9 @@
     "configs": [
       {
         "command": "node",
-        "args": ["/path/to/wxflows-server/build/index.js"],
+        "args": [
+          "/path/to/wxflows-server/build/index.js"
+        ],
         "env": {
           "WXFLOWS_APIKEY": "YOUR_WXFLOWS_APIKEY",
           "WXFLOWS_ENDPOINT": "YOUR_WXFLOWS_ENDPOINT"
@@ -986,7 +1133,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@integration-app/mcp-server"],
+        "args": [
+          "-y",
+          "@integration-app/mcp-server"
+        ],
         "env": {
           "INTEGRATION_APP_TOKEN": "<your-integration-app-token>",
           "INTEGRATION_KEY": "hubspot"
@@ -1003,7 +1153,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@jetbrains/mcp-proxy"]
+        "args": [
+          "-y",
+          "@jetbrains/mcp-proxy"
+        ]
       }
     ]
   },
@@ -1016,7 +1169,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["kagimcp"],
+        "args": [
+          "kagimcp"
+        ],
         "env": {
           "KAGI_API_KEY": "YOUR_API_KEY_HERE",
           "KAGI_SUMMARIZER_ENGINE": "YOUR_ENGINE_CHOICE_HERE"
@@ -1033,7 +1188,9 @@
     "configs": [
       {
         "command": "node",
-        "args": ["<absolute-path>/build/index.js"],
+        "args": [
+          "<absolute-path>/build/index.js"
+        ],
         "env": {
           "LANGFUSE_PUBLIC_KEY": "your-public-key",
           "LANGFUSE_SECRET_KEY": "your-secret-key",
@@ -1051,7 +1208,10 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["logfire-mcp", "--read-token=YOUR-TOKEN"]
+        "args": [
+          "logfire-mcp",
+          "--read-token=YOUR-TOKEN"
+        ]
       }
     ]
   },
@@ -1064,7 +1224,9 @@
     "configs": [
       {
         "command": "node",
-        "args": ["CHANGE/THIS/PATH/TO/mailgun-mcp-server/src/mailgun-mcp.js"],
+        "args": [
+          "CHANGE/THIS/PATH/TO/mailgun-mcp-server/src/mailgun-mcp.js"
+        ],
         "env": {
           "MAILGUN_API_KEY": "YOUR-mailgun-api-key"
         }
@@ -1080,7 +1242,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@makehq/mcp-server"],
+        "args": [
+          "-y",
+          "@makehq/mcp-server"
+        ],
         "env": {
           "MAKE_API_KEY": "<your-api-key>",
           "MAKE_ZONE": "<your-zone>",
@@ -1098,7 +1263,10 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["-n", "meilisearch-mcp"]
+        "args": [
+          "-n",
+          "meilisearch-mcp"
+        ]
       }
     ]
   },
@@ -1111,15 +1279,28 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "-v", "claude-memory:/app/dist", "--rm", "mcp/memory"]
+        "args": [
+          "run",
+          "-i",
+          "-v",
+          "claude-memory:/app/dist",
+          "--rm",
+          "mcp/memory"
+        ]
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-memory"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-memory"
+        ]
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-memory"],
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-memory"
+        ],
         "env": {
           "MEMORY_FILE_PATH": "/path/to/custom/memory.json"
         }
@@ -1163,6 +1344,23 @@
       }
     ]
   },
+  "mint": {
+    "name": "Mint",
+    "description": "Generate, revise, and export textured 3D models (GLB), playable 3D worlds, PBR materials, animations, and audio via Mint's remote OAuth 2.1 MCP server.",
+    "link": "https://docs.mint.gg/integrations/mcp",
+    "icon": "iVBORw0KGgoAAAANSUhEUgAAAlgAAAJYCAYAAAC+ZpjcAAAACXBIWXMAACE4AAAhOAFFljFgAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAOdEVYdFNvZnR3YXJlAEZpZ21hnrGWYwAACzZJREFUeAHt2SFOHFAURuFLg6ygokkrKioqKirGTw2uLboCWVeBb9JlkLAEVkCCQ42fPaBw4JAQNjCDOAbm+5K3g1+c3Le3ujt8GAAAMm8GAICUwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiAksAICYwAIAiO0Pr8Ly4Gqgsli+m9OLxbDdydF61qvbYbMfxx/n/9nXgV3hggUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAEBNYAAAxgQUAENsf2CG//36a77/eD5vdXN/PydF62O7n8Yf58+/zsJlNPd/pxWJ4+QQWO+XLt7ezWB4Mm61XT+922O4prmxqu8vze5tip/giBACICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgCICSwAgJjAAgaAlsACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACAmMACAIgJLACA2N7q7vBhAADIuGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQEFgBATGABAMQeAQHOLBcXV9TeAAAAAElFTkSuQmCC",
+    "author": "mintdotgg",
+    "configs": [
+      {
+        "command": "npx",
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.mint.gg/mcp"
+        ]
+      }
+    ]
+  },
   "momento": {
     "name": "Momento",
     "description": "Momento Cache lets you quickly improve your performance, reduce costs, and handle load at any scale.",
@@ -1172,7 +1370,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@gomomento/mcp-momento"],
+        "args": [
+          "-y",
+          "@gomomento/mcp-momento"
+        ],
         "env": {
           "MOMENTO_API_KEY": "your-api-key",
           "MOMENTO_CACHE_NAME": "your-cache-name",
@@ -1209,7 +1410,12 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["--directory", "/path/to/needle-mcp", "run", "needle-mcp"],
+        "args": [
+          "--directory",
+          "/path/to/needle-mcp",
+          "run",
+          "needle-mcp"
+        ],
         "env": {
           "NEEDLE_API_KEY": "your_needle_api_key"
         }
@@ -1225,7 +1431,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-neo4j-cypher@0.2.1"],
+        "args": [
+          "mcp-neo4j-cypher@0.2.1"
+        ],
         "env": {
           "NEO4J_URI": "bolt://localhost:7687",
           "NEO4J_USERNAME": "neo4j",
@@ -1258,7 +1466,11 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "mcp-remote", "https://mcp.neon.tech/sse"]
+        "args": [
+          "-y",
+          "mcp-remote",
+          "https://mcp.neon.tech/sse"
+        ]
       }
     ]
   },
@@ -1271,24 +1483,28 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@notionhq/notion-mcp-server"],
+        "args": [
+          "-y",
+          "@notionhq/notion-mcp-server"
+        ],
         "env": {
           "OPENAPI_MCP_HEADERS": "{\"Authorization\": \"Bearer ntn_****\", \"Notion-Version\": \"2022-06-28\" }"
         }
       },
       {
-      "command": "docker",
-      "args": [
-        "run",
-        "--rm",
-        "-i",
-        "-e", "OPENAPI_MCP_HEADERS",
-        "mcp/notion"
-      ],
-      "env": {
-        "OPENAPI_MCP_HEADERS": "{\"Authorization\":\"Bearer ntn_****\",\"Notion-Version\":\"2022-06-28\"}"
+        "command": "docker",
+        "args": [
+          "run",
+          "--rm",
+          "-i",
+          "-e",
+          "OPENAPI_MCP_HEADERS",
+          "mcp/notion"
+        ],
+        "env": {
+          "OPENAPI_MCP_HEADERS": "{\"Authorization\":\"Bearer ntn_****\",\"Notion-Version\":\"2022-06-28\"}"
+        }
       }
-    }
     ]
   },
   "oceanbase": {
@@ -1300,7 +1516,12 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["--directory", "path/to/mcp-oceanbase", "run", "oceanbase_mcp_server"],
+        "args": [
+          "--directory",
+          "path/to/mcp-oceanbase",
+          "run",
+          "oceanbase_mcp_server"
+        ],
         "env": {
           "OB_HOST": "localhost",
           "OB_PORT": "2881",
@@ -1320,7 +1541,12 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@smithery/cli@latest", "install", "@OctagonAI/octagon-mcp-server"]
+        "args": [
+          "-y",
+          "@smithery/cli@latest",
+          "install",
+          "@OctagonAI/octagon-mcp-server"
+        ]
       }
     ]
   },
@@ -1333,7 +1559,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["oxylabs-mcp"],
+        "args": [
+          "oxylabs-mcp"
+        ],
         "env": {
           "OXYLABS_USERNAME": "OXYLABS_USERNAME",
           "OXYLABS_PASSWORD": "OXYLABS_PASSWORD"
@@ -1352,7 +1580,12 @@
       },
       {
         "command": "uv",
-        "args": ["--directory", "/<Absolute-path-to-folder>/oxylabs-mcp", "run", "oxylabs-mcp"],
+        "args": [
+          "--directory",
+          "/<Absolute-path-to-folder>/oxylabs-mcp",
+          "run",
+          "oxylabs-mcp"
+        ],
         "env": {
           "OXYLABS_USERNAME": "OXYLABS_USERNAME",
           "OXYLABS_PASSWORD": "OXYLABS_PASSWORD"
@@ -1387,7 +1620,11 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@paypal/mcp", "--tools=all"],
+        "args": [
+          "-y",
+          "@paypal/mcp",
+          "--tools=all"
+        ],
         "env": {
           "PAYPAL_ACCESS_TOKEN": "YOUR_PAYPAL_ACCESS_TOKEN",
           "PAYPAL_ENVIRONMENT": "SANDBOX"
@@ -1404,14 +1641,24 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "-e", "PERPLEXITY_API_KEY", "mcp/perplexity-ask"],
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "-e",
+          "PERPLEXITY_API_KEY",
+          "mcp/perplexity-ask"
+        ],
         "env": {
           "PERPLEXITY_API_KEY": "YOUR_API_KEY_HERE"
         }
       },
       {
         "command": "npx",
-        "args": ["-y", "server-perplexity-ask"],
+        "args": [
+          "-y",
+          "server-perplexity-ask"
+        ],
         "env": {
           "PERPLEXITY_API_KEY": "YOUR_API_KEY_HERE"
         }
@@ -1427,11 +1674,21 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "mcp/postgres", "postgresql://host.docker.internal:5432/mydb"]
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "mcp/postgres",
+          "postgresql://host.docker.internal:5432/mydb"
+        ]
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-postgres", "postgresql://localhost/mydb"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-postgres",
+          "postgresql://localhost/mydb"
+        ]
       }
     ]
   },
@@ -1466,11 +1723,22 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "--init", "-e", "DOCKER_CONTAINER=true", "mcp/puppeteer"]
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "--init",
+          "-e",
+          "DOCKER_CONTAINER=true",
+          "mcp/puppeteer"
+        ]
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-puppeteer"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-puppeteer"
+        ]
       }
     ]
   },
@@ -1483,7 +1751,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-server-qdrant"],
+        "args": [
+          "mcp-server-qdrant"
+        ],
         "env": {
           "QDRANT_URL": "https://xyz-example.eu-central.aws.cloud.qdrant.io:6333",
           "QDRANT_API_KEY": "your_api_key",
@@ -1527,7 +1797,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@raygun.io/mcp-server-raygun"],
+        "args": [
+          "-y",
+          "@raygun.io/mcp-server-raygun"
+        ],
         "env": {
           "RAYGUN_PAT_TOKEN": "your-pat-token-here"
         }
@@ -1543,11 +1816,21 @@
     "configs": [
       {
         "command": "docker",
-        "args": ["run", "-i", "--rm", "mcp/redis", "redis://host.docker.internal:6379"]
+        "args": [
+          "run",
+          "-i",
+          "--rm",
+          "mcp/redis",
+          "redis://host.docker.internal:6379"
+        ]
       },
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-redis", "redis://localhost:6379"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-redis",
+          "redis://localhost:6379"
+        ]
       }
     ]
   },
@@ -1560,7 +1843,9 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["@riza-io/riza-mcp"],
+        "args": [
+          "@riza-io/riza-mcp"
+        ],
         "env": {
           "RIZA_API_KEY": "your-api-key"
         }
@@ -1576,7 +1861,9 @@
     "configs": [
       {
         "command": "node",
-        "args": ["path/to/screenshotone/mcp/build/index.js"],
+        "args": [
+          "path/to/screenshotone/mcp/build/index.js"
+        ],
         "env": {
           "SCREENSHOTONE_API_KEY": "<your api key>"
         }
@@ -1592,7 +1879,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "search1api-mcp"],
+        "args": [
+          "-y",
+          "search1api-mcp"
+        ],
         "env": {
           "SEARCH1API_KEY": "YOUR_SEARCH1API_KEY"
         }
@@ -1608,7 +1898,9 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["semgrep-mcp"],
+        "args": [
+          "semgrep-mcp"
+        ],
         "env": {
           "SEMGREP_APP_TOKEN": "<token>"
         }
@@ -1624,7 +1916,11 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-server-sentry", "--auth-token", "YOUR_SENTRY_TOKEN"]
+        "args": [
+          "mcp-server-sentry",
+          "--auth-token",
+          "YOUR_SENTRY_TOKEN"
+        ]
       }
     ]
   },
@@ -1637,11 +1933,19 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@modelcontextprotocol/server-sequential-thinking"]
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
       },
       {
         "command": "docker",
-        "args": ["run", "--rm", "-i", "mcp/sequentialthinking"]
+        "args": [
+          "run",
+          "--rm",
+          "-i",
+          "mcp/sequentialthinking"
+        ]
       }
     ]
   },
@@ -1654,7 +1958,11 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["singlestore-mcp-server", "start", "<SINGLESTORE_API_KEY>"]
+        "args": [
+          "singlestore-mcp-server",
+          "start",
+          "<SINGLESTORE_API_KEY>"
+        ]
       }
     ]
   },
@@ -1667,7 +1975,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@zencoderai/slack-mcp-server"],
+        "args": [
+          "-y",
+          "@zencoderai/slack-mcp-server"
+        ],
         "env": {
           "SLACK_BOT_TOKEN": "xoxb-your-bot-token",
           "SLACK_TEAM_ID": "T01234567",
@@ -1738,7 +2049,12 @@
     "configs": [
       {
         "command": "uv",
-        "args": ["run", "--with", "mcp-server-starrocks", "mcp-server-starrocks"],
+        "args": [
+          "run",
+          "--with",
+          "mcp-server-starrocks",
+          "mcp-server-starrocks"
+        ],
         "env": {
           "STARROCKS_HOST": "default localhost",
           "STARROCKS_PORT": "default 9030",
@@ -1757,7 +2073,12 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@stripe/mcp", "--tools=all", "--api-key=YOUR_STRIPE_SECRET_KEY"]
+        "args": [
+          "-y",
+          "@stripe/mcp",
+          "--tools=all",
+          "--api-key=YOUR_STRIPE_SECRET_KEY"
+        ]
       }
     ]
   },
@@ -1770,7 +2091,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "tavily-mcp@0.1.4"],
+        "args": [
+          "-y",
+          "tavily-mcp@0.1.4"
+        ],
         "env": {
           "TAVILY_API_KEY": "your-api-key-here"
         }
@@ -1832,7 +2156,10 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["mcp-tinybird", "stdio"],
+        "args": [
+          "mcp-tinybird",
+          "stdio"
+        ],
         "env": {
           "TB_API_URL": "<TINYBIRD_API_URL>",
           "TB_ADMIN_TOKEN": "<TINYBIRD_ADMIN_TOKEN>"
@@ -1849,14 +2176,23 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["--from", "unifai-sdk", "unifai-tools-mcp"],
+        "args": [
+          "--from",
+          "unifai-sdk",
+          "unifai-tools-mcp"
+        ],
         "env": {
           "UNIFAI_AGENT_API_KEY": ""
         }
       },
       {
         "command": "npx",
-        "args": ["-y", "-p", "unifai-sdk", "unifai-tools-mcp"],
+        "args": [
+          "-y",
+          "-p",
+          "unifai-sdk",
+          "unifai-tools-mcp"
+        ],
         "env": {
           "UNIFAI_AGENT_API_KEY": ""
         }
@@ -1872,14 +2208,19 @@
     "configs": [
       {
         "command": "uvx",
-        "args": ["uns_mcp"],
+        "args": [
+          "uns_mcp"
+        ],
         "env": {
           "UNSTRUCTURED_API_KEY": "<your-key>"
         }
       },
       {
         "command": "python",
-        "args": ["-m", "uns_mcp"],
+        "args": [
+          "-m",
+          "uns_mcp"
+        ],
         "env": {
           "UNSTRUCTURED_API_KEY": "<your-key>"
         }
@@ -1895,7 +2236,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["-y", "@vectorize-io/vectorize-mcp-server@latest"],
+        "args": [
+          "-y",
+          "@vectorize-io/vectorize-mcp-server@latest"
+        ],
         "env": {
           "VECTORIZE_ORG_ID": "your-org-id",
           "VECTORIZE_TOKEN": "your-token",
@@ -1913,7 +2257,10 @@
     "configs": [
       {
         "command": "npx",
-        "args": ["mcp-remote", "https://actions.zapier.com/mcp/YOUR_MCP_KEY/sse"]
+        "args": [
+          "mcp-remote",
+          "https://actions.zapier.com/mcp/YOUR_MCP_KEY/sse"
+        ]
       }
     ]
   },
@@ -1926,7 +2273,10 @@
     "configs": [
       {
         "command": "/usr/local/bin/uv",
-        "args": ["run", "path/to/zenml_server.py"],
+        "args": [
+          "run",
+          "path/to/zenml_server.py"
+        ],
         "env": {
           "LOGLEVEL": "INFO",
           "NO_COLOR": "1",
